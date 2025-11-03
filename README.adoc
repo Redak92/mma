@@ -1,6 +1,6 @@
 = Un Mini Moteur Algébrique
 
-Remplir _NOM, Prénom, no_étudiant, NC1_
+Remplir GUIBERT, Bastien, 22307051, NC104
 
 
 **Notez** Des avenants et/ou clarifications à ce projet seront publiés  http://persee.prism.uvsq.fr/pub/cp/td/td4/alg_avenants.html[ici]. Vous serez prévenu par mail.
